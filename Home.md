@@ -1,7 +1,7 @@
 # AdAway
 
 ## User information
-[[Hosts Sources|Hosts File Sources]]  
+[[Hosts File Sources|HostsSources]]  
 [[Common Issues & Resolutions|Solutions]]  
 [[List of problematic applications|ProblematicApps]]
 
