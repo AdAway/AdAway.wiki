@@ -4,8 +4,8 @@ The following host sources are default in AdAway and thus supported by the autho
 
 | Website | direct URLs | Secure Connection | Description  | License |
 | ------- | ------- | ------- | ------------ | ------- |
-| [https://adaway.org](adaway.org) | `https://adaway.org/hosts.txt` | Y | Special hosts file for AdAway containing mobile ad provider. | CC Attribution 3.0 |
-| [https://hosts-file.net](hosts-file.net)| `https://hosts-file.net/ad_servers.txt` | Y | hpHosts | Allowed AdAway project to use it as default. See [hosts-file.net/?s=Download](https://hosts-file.net/?s=Download) for a variety of other blocking categories. |
+| [adaway.org](https://adaway.org) | `https://adaway.org/hosts.txt` | Y | Special hosts file for AdAway containing mobile ad provider. | CC Attribution 3.0 |
+| [hosts-file.net](https://hosts-file.net)| `https://hosts-file.net/ad_servers.txt` | Y | hpHosts | Allowed AdAway project to use it as default. See [hosts-file.net/?s=Download](https://hosts-file.net/?s=Download) for a variety of other blocking categories. |
 | [pgl.yoyo.org/adservers](https://pgl.yoyo.org/adservers)| `https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimetype=plaintext` | Y | Yoyos Hosts file in several formats. | [MCRAE GENERAL PUBLIC LICENSE (version 4.r53)](https://pgl.yoyo.org/license/) |
 
 _(*)_ Due to security reasons AdAway does only allow secure hosts-file URLs. i.e. http**s** is mandatory. You won't be able to save http URLs.
