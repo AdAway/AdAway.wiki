@@ -1,6 +1,6 @@
 ## AdAway's default hosts sources
 
-The following host sources are default in AdAway and thus supported by the author (see https://github.com/dschuermann/ad-away/wiki/HostsSources#what-are-the-criteria-to-make-a-hosts-source-default-in-adaway)
+The following host sources are default in AdAway and thus supported by the author (see [What are the criteria to make a hosts source default in AdAway?](#what-are-the-criteria-to-make-a-hosts-source-default-in-adaway))
 
 | Website | direct URLs | Secure Connection | Description  | License |
 | ------- | ------- | ------- | ------------ | ------- |
