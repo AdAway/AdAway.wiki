@@ -22,7 +22,7 @@ _(*)_ Due to security reasons AdAway does only allow secure hosts-file URLs. i.e
 | [sysctl.org/cameleon](http://sysctl.org/cameleon)<br/>`http://sysctl.org/cameleon/hosts` | Hosts file of the CAMELEON Ad-blocking system. Some false positives (audiogalaxy). | N | N - Not available via SSL. | Unknown |
 | [rlwpx.free.fr/WPFF/hosts.htm](http://rlwpx.free.fr/WPFF/hosts.htm) | Different available hosts files.| N | N - Only zip or 7z | Unknown |
 | [someonewhocares.org/hosts](https://someonewhocares.org/hosts)<br/>`https://someonewhocares.org/hosts/hosts` | Includes not only ad servers | Y | Y | Include URL |
-| [www.malwaredomainlist.com](https://www.malwaredomainlist.com)<br/>`https://www.malwaredomainlist.com/hostslist/hosts.txt` | Malware list | Y | Y | Unknown |
+| [malwaredomainlist.com](https://www.malwaredomainlist.com)<br/>`https://www.malwaredomainlist.com/hostslist/hosts.txt` | Malware list | Y | Y | Unknown |
 | [hostsfile.org/hosts.html](https://www.hostsfile.org/hosts.html)<br/>`https://www.hostsfile.org/Downloads/hosts.txt` |  | Y | Y | Unknown |
 | [github.com/lewisje/jansal/blob/wiki/HostsFile.md](https://github.com/lewisje/jansal/blob/wiki/HostsFile.md)<br/>`https://raw.githubusercontent.com/lewisje/jansal/master/adblock/hosts` |   | Y | Y| Unknown |
 | [logroid.blogspot.com/search/label/hosts](https://logroid.blogspot.com/search/label/hosts)<br/>`https://logroid.github.io/blogger/file/hosts.txt` | Japanese blocklist. Dedicated to work with AdAway in particular. | Y | Y | Unknown |
