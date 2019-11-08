@@ -1,6 +1,7 @@
 # How to Log DNS Requests
 
-**This feature only works till Android 8 Oreo. Beginning with Android 9+, the DNS traffic is encrypted by the system and cannot be snooped.**
+**This feature only works till Android 8 Oreo. See [#1230](https://github.com/AdAway/AdAway/issues/1230).  
+Beginning with Android 9+, the DNS traffic is encrypted by the system and cannot be snooped.**
 
 1. Start AdAway and go to the Menu.
 2. Select "Log DNS Requests"
