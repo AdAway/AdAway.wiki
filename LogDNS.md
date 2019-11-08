@@ -1,5 +1,7 @@
 # How to Log DNS Requests
 
+**This feature only works till Android 8 Oreo. Beginning with Android 9+, the DNS traffic is encrypted by the system and cannot be spoofed.**
+
 1. Start AdAway and go to the Menu.
 2. Select "Log DNS Requests"
 3. Click 'TCPDUMP IS NOT RUNNING!'
