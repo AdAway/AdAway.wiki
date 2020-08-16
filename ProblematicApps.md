@@ -74,6 +74,10 @@ Some applications need to connect to specific hostnames, that normally provide a
 
   * ``ad.71i.de``
 
+## TD Insurance
+
+  * ``http://nexus.ensighten.com``
+
 ## Viggle
 *https://play.google.com/store/apps/details?id=com.functionx.viggle*
 
