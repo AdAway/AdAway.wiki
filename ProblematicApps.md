@@ -76,7 +76,7 @@ Some applications need to connect to specific hostnames, that normally provide a
 
 ## TD Insurance
 
-  * ``http://nexus.ensighten.com``
+  * ``nexus.ensighten.com``
 
 ## Viggle
 *https://play.google.com/store/apps/details?id=com.functionx.viggle*
