@@ -82,3 +82,7 @@ Some applications need to connect to specific hostnames, that normally provide a
 *https://play.google.com/store/apps/details?id=com.functionx.viggle*
 
   * ``data.flurry.com``
+
+## NordVPN
+
+  * ``launches.appsflyer.com``
