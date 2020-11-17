@@ -7,6 +7,7 @@ The following host sources are default in AdAway and thus supported by the autho
 |[adaway.org](https://adaway.org) <br/>`https://adaway.org/hosts.txt` | Special hosts file for AdAway containing mobile ad provider. | CC Attribution 3.0 |
 |[github.com/StevenBlack/hosts](https://github.com/StevenBlack/hosts)<br/>`https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts`| Default StevenBlack's host file containing adware and malware domains - See [readme.md](https://github.com/StevenBlack/hosts/blob/master/readme.md) for a variety of other blocking categories. | [MIT license](https://github.com/StevenBlack/hosts/blob/master/license.txt) |
 |[pgl.yoyo.org/adservers](https://pgl.yoyo.org/adservers)<br/>`https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimetype=plaintext`| Yoyos Hosts file in several formats. | [MCRAE GENERAL PUBLIC LICENSE (version 4.r53)](https://pgl.yoyo.org/license/) |
+| [winhelp2002.mvps.org](https://winhelp2002.mvps.org)<br/>`https://winhelp2002.mvps.org/hosts.txt` | Hosts file project of a former Microsoft Most Valuable Professional (MVP). | CC Attribution-NonCommercial-ShareAlike 3.0 |
 
 _(*)_ Due to security reasons AdAway does only allow secure hosts-file URLs. i.e. http**s** is mandatory. You won't be able to save http URLs.
 
@@ -17,7 +18,6 @@ _(*)_ Due to security reasons AdAway does only allow secure hosts-file URLs. i.e
 
 | Website & direct URLs | Description  | Secure<br/>Connection | Suitable for direct<br/>AdAway integration | License |
 | ------- | ------- | ------------ | ------- | ------- |
-| [winhelp2002.mvps.org](http://winhelp2002.mvps.org)<br/>`http://winhelp2002.mvps.org/hosts.txt` | Hosts file project of a former Microsoft Most Valuable Professional (MVP). | N | N - Not available via SSL. | CC Attribution-NonCommercial-ShareAlike 3.0 |
 | [sysctl.org/cameleon](http://sysctl.org/cameleon)<br/>`http://sysctl.org/cameleon/hosts` | Hosts file of the CAMELEON Ad-blocking system. Some false positives (audiogalaxy). | N | N - Not available via SSL. | Unknown |
 | [rlwpx.free.fr/WPFF/hosts.htm](http://rlwpx.free.fr/WPFF/hosts.htm) | Different available hosts files.| N | N - Only zip or 7z | Unknown |
 | [someonewhocares.org/hosts](https://someonewhocares.org/hosts)<br/>`https://someonewhocares.org/hosts/hosts` | Includes not only ad servers | Y | Y | Include URL |
