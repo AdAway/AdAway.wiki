@@ -18,7 +18,7 @@ _(*)_ Due to security reasons AdAway does only allow secure hosts-file URLs. i.e
 
 | Website & direct URLs | Description  | Secure<br/>Connection | Suitable for direct<br/>AdAway integration | License |
 | ------- | ------- | ------------ | ------- | ------- |
-| [sysctl.org/cameleon](http://sysctl.org/cameleon)<br/>`http://sysctl.org/cameleon/hosts` | Hosts file of the CAMELEON Ad-blocking system. Some false positives (audiogalaxy). | N | N - Not available via SSL. | Unknown |
+| [sysctl.org/cameleon](https://sysctl.org/cameleon)<br/>`https://sysctl.org/cameleon/hosts` | Hosts file of the CAMELEON Ad-blocking system. Some false positives (audiogalaxy). | Y | Y | Unknown |
 | [rlwpx.free.fr/WPFF/hosts.htm](http://rlwpx.free.fr/WPFF/hosts.htm) | Different available hosts files.| N | N - Only zip or 7z | Unknown |
 | [someonewhocares.org/hosts](https://someonewhocares.org/hosts)<br/>`https://someonewhocares.org/hosts/hosts` | Includes not only ad servers | Y | Y | Include URL |
 | [malwaredomainlist.com](https://www.malwaredomainlist.com)<br/>`https://www.malwaredomainlist.com/hostslist/hosts.txt` | Malware list | Y | Y | Unknown |
