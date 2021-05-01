@@ -1,5 +1,14 @@
-Some applications need to connect to specific hostnames, that normally provide ads. To get these apps working some hostnames in AdAway need to be added to Whitelist (Your Lists -> Whitelist). After adding hostnames to your Whitelist apply AdAway again!
+Some applications need to connect to specific hostnames, that normally provide ads. To get these apps working some hostnames need to be allowed.
 
+In AdAway 4.x and below, you need to add them to your _Whitelist_.<br>
+_Your Lists -> Whitelist_
+
+In AdAway 5.x and above, you need to add them to your _Allowed_ list.<br>
+_Allowed_
+
+After adding hostnames to your list you need to apply AdAway again!
+
+---
 ## Fitbit (Clockface and App store)
 
   * ``www.google-analytics.com``
