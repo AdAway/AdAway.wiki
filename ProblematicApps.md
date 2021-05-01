@@ -9,27 +9,6 @@ _Allowed_
 After adding hostnames to your list you need to apply AdAway again!
 
 ---
-## Fitbit (Clockface and App store)
-
-  * ``www.google-analytics.com``
-
-## Tapatalk
-
-  * ``redirect.viglink.com``
-
-## RTV4D
-
-  * ``s0.2mdn.net``
-
-## CamScanner
-
-  * ``d117.intsig.net``
-  * ``*intsig*``
-
-## TechCrunch
-
-  * ``o.aolcdn.com``
-
 ## 9Gag
 
   * ``*.cloudfront.net``
@@ -38,23 +17,84 @@ After adding hostnames to your list you need to apply AdAway again!
 
   * ``*amazon-adsystem.com``
 
-## N24
+> With amazon app in spain I have to use amazon to work with it. I use only \*amazon-adsystem.com the app doesn't work
 
-  * ``*s0.2mdn.net*`` (videos?)
+## Asphalt 8
+
+  * ``*gameloft*``
+
+## CamScanner
+
+  * ``d117.intsig.net``
+  * ``*intsig*``
 
 ## CBC Sports, Olympics, News, etc. (Also web streaming video)
 
   * ``s0.2mdn.net``
   * ``livepassdl.conviva.com``
 
-## Asphalt 8
+## CNN Breaking US & World News
 
-  * ``*gameloft*``
+  * ``geolocation.onetrust.com``
+
+## Facebook
+
+  * ``edge.mqtt.facebook.com``
+  * ``graph.facebook.com``
+
+## Fitbit (Clockface and App store)
+
+  * ``www.google-analytics.com``
+
+## Medscape
+
+  * ``bi.medscape.com``
 
 ## My Verizon / NFL Mobile application
 
   * ``ehg-verizon.hitbox.com``
   * ``oascentral.verizononline.com``
+
+## N24
+
+  * ``*s0.2mdn.net*`` (videos?)
+
+## nbcnews.com
+
+  * ``*msnbc*``
+  * ``*nbcnews*``
+
+## NordVPN
+
+  * ``launches.appsflyer.com``
+
+## realtor.com
+
+  * ``assets.adobedtm.com``
+
+## RTV4D
+
+  * ``s0.2mdn.net``
+
+## Sport1
+_SPORT1_ [PlayStore](https://play.google.com/store/apps/details?id=sport1.mobile.android.apps)
+  * ``ad.71i.de``
+
+## Star Wars Commander
+
+  * ``connect.tapjoy.com``
+
+## Tapatalk
+
+  * ``redirect.viglink.com``
+
+## TD Insurance
+
+  * ``nexus.ensighten.com``
+
+## TechCrunch
+
+  * ``o.aolcdn.com``
 
 ## Wordpress Stats
 
@@ -65,37 +105,10 @@ After adding hostnames to your list you need to apply AdAway again!
   * ``androidsdk.ads``
   * ``mydas.mobi``
 
-## Medscape
-
-  * ``bi.medscape.com``
-
-## realtor.com
-
-  * ``assets.adobedtm.com``
-
-## nbcnews.com
-
-  * ``*msnbc*``
-  * ``*nbcnews*``
-
-## Star Wars Commander
-
-  * ``connect.tapjoy.com``
-
-## Sport1
-*https://play.google.com/store/apps/details?id=sport1.mobile.android.apps*
-
-  * ``ad.71i.de``
-
-## TD Insurance
-
-  * ``nexus.ensighten.com``
-
 ## Viggle
-*https://play.google.com/store/apps/details?id=com.functionx.viggle*
-
+_Viggle_ [PlayStore](https://play.google.com/store/apps/details?id=com.functionx.viggle)
   * ``data.flurry.com``
 
-## NordVPN
-
-  * ``launches.appsflyer.com``
+## YouTube Watch History
+  * ``s.youtube.com``
+  * ``s*.youtube.com``
