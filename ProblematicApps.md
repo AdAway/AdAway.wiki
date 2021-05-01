@@ -96,6 +96,10 @@ _SPORT1_ [PlayStore](https://play.google.com/store/apps/details?id=sport1.mobile
 
   * ``o.aolcdn.com``
 
+## Viggle
+_Viggle_ [PlayStore](https://play.google.com/store/apps/details?id=com.functionx.viggle)
+  * ``data.flurry.com``
+
 ## Wordpress Stats
 
   * ``stats.wordpress.com``
@@ -104,10 +108,6 @@ _SPORT1_ [PlayStore](https://play.google.com/store/apps/details?id=sport1.mobile
 
   * ``androidsdk.ads``
   * ``mydas.mobi``
-
-## Viggle
-_Viggle_ [PlayStore](https://play.google.com/store/apps/details?id=com.functionx.viggle)
-  * ``data.flurry.com``
 
 ## YouTube Watch History
   * ``s.youtube.com``
