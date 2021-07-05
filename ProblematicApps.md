@@ -112,3 +112,6 @@ _Viggle_ [PlayStore](https://play.google.com/store/apps/details?id=com.functionx
 ## YouTube Watch History
   * ``s.youtube.com``
   * ``s*.youtube.com``
+
+## [DANA - Indonesia's Digital Wallet](https://play.google.com/store/apps/details?id=id.dana&hl=en&gl=US)
+  * ``*dana*``
