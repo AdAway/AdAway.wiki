@@ -114,4 +114,5 @@ _Viggle_ [PlayStore](https://play.google.com/store/apps/details?id=com.functionx
   * ``s*.youtube.com``
 
 ## [DANA - Indonesia's Digital Wallet](https://play.google.com/store/apps/details?id=id.dana&hl=en&gl=US)
-  * ``*dana*``
+  * ``*branch.io*``
+  * ``*split.io*``
