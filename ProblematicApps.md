@@ -93,5 +93,4 @@ After adding hostnames to your list you need to apply AdAway again!
   * ``mydas.mobi``
 
 ## YouTube Watch History
-  * ``s.youtube.com``
-  * ``s*.youtube.com``
+  * ``*s.youtube.com``
