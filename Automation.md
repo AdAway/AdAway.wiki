@@ -22,3 +22,16 @@ All available commands can be found [here](https://github.com/AdAway/AdAway/blob
 _Note:_ In order to request the custom permission, the automation application must declare it in its manifest. This might require an update from its developer. Until it is done, check the compatibility mode below.
 
 ## Compatibility mode
+
+If your automation application does not declare the AdAway custom permission, you still can use the _compatibility mode_.
+
+This mode consist in installing the AdAway Automation application that will catch the broadcast intent with your command and safely forward them to AdAway application. So instead of sending command to AdAway, you must send command the AdAway Automation application by sending a broadcast intent:
+ 
+  - The intent action must be `org.adaway.action.SEND_COMMAND_INSECURE`
+  - The intent must have an extra String to specify the command where its key is `COMMAND` and its value the command name (in uppercase).
+  - The intent package must be specified to `org.adaway.automation` on modern Android versions (4.0+) for security reason.
+
+_Note:_ Compared to the default integration, action and package of the intent are different. Only the command extra is the same.
+
+### Example: Tasker
+
