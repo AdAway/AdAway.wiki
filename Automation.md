@@ -58,10 +58,11 @@ Where the `Send intent` of `Enable Adblock` is configured according:
 
 And the `Send intent` of `Disable Adblock` is configured according:
 
-
 [<img src="https://github.com/AdAway/AdAway/blob/master/Resources/tasker/6-disable-adblock-task-details1.jpg"
     alt="Create tasks"
     height="512">](https://github.com/AdAway/AdAway/blob/master/Resources/tasker/6-disable-adblock-task-details1.jpg)
 [<img src="https://github.com/AdAway/AdAway/blob/master/Resources/tasker/7-disable-adblock-task-details2.jpg"
     alt="Create tasks"
     height="512">](https://github.com/AdAway/AdAway/blob/master/Resources/tasker/7-disable-adblock-task-details2.jpg)
+
+Additional information about Tasker `Send intent` can be found in [the Tasker documentation](https://tasker.joaoapps.com/userguide/en/intents.html). 
