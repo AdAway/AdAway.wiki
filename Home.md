@@ -6,7 +6,7 @@
 [[List of problematic applications|ProblematicApps]]
 
 ## Advanced Information
-[[Hosts file Syntax|HostsSyntax]]
+[[Hosts file Syntax|HostsSyntax]]  
 [[Automation and Tasker integration|Automation]]
 
 ## Facts
