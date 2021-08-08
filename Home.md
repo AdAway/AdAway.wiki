@@ -7,7 +7,7 @@
 
 ## Advanced Information
 [[Hosts file Syntax|HostsSyntax]]
-
+[[Automation and Tasker integration|Automation]]
 
 ## Facts
 
