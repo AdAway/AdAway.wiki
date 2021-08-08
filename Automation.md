@@ -35,3 +35,33 @@ _Note:_ Compared to the default integration, action and package of the intent ar
 
 ### Example: Tasker
 
+Below are the demonstration about how to create two Tasker tasks using _compatibility mode_:
+
+[<img src="https://github.com/AdAway/AdAway/blob/master/Resources/tasker/1-create-tasks.jpg"
+    alt="Create tasks"
+    height="512">](https://github.com/AdAway/AdAway/blob/master/Resources/tasker/1-create-tasks.jpg)
+[<img src="https://github.com/AdAway/AdAway/blob/master/Resources/tasker/2-enable-adblock-task.jpg"
+    alt="Enable ad-block task"
+    height="512">](https://github.com/AdAway/AdAway/blob/master/Resources/tasker/2-enable-adblock-task.jpg)
+[<img src="https://github.com/AdAway/AdAway/blob/master/Resources/tasker/5-disable-adblock-task.jpg"
+    alt="Enable ad-block task"
+    height="512">](https://github.com/AdAway/AdAway/blob/master/Resources/tasker/5-disable-adblock-task.jpg)
+
+Where the `Send intent` of `Enable Adblock` is configured according:
+
+[<img src="https://github.com/AdAway/AdAway/blob/master/Resources/tasker/3-enable-adblock-task-details1.jpg"
+    alt="Create tasks"
+    height="512">](https://github.com/AdAway/AdAway/blob/master/Resources/tasker/3-enable-adblock-task-details1.jpg)
+[<img src="https://github.com/AdAway/AdAway/blob/master/Resources/tasker/4-enable-adblock-task-details2.jpg"
+    alt="Create tasks"
+    height="512">](https://github.com/AdAway/AdAway/blob/master/Resources/tasker/4-enable-adblock-task-details2.jpg)
+
+And the `Send intent` of `Disable Adblock` is configured according:
+
+
+[<img src="https://github.com/AdAway/AdAway/blob/master/Resources/tasker/6-disable-adblock-task-details1.jpg"
+    alt="Create tasks"
+    height="512">](https://github.com/AdAway/AdAway/blob/master/Resources/tasker/6-disable-adblock-task-details1.jpg)
+[<img src="https://github.com/AdAway/AdAway/blob/master/Resources/tasker/7-disable-adblock-task-details2.jpg"
+    alt="Create tasks"
+    height="512">](https://github.com/AdAway/AdAway/blob/master/Resources/tasker/7-disable-adblock-task-details2.jpg)
