@@ -1,3 +1,24 @@
-# Automation
+# Sending Commands to AdAway
 
-Incoming documentation...
+## Concept
+
+AdAway application can receive commands from other Android application.
+
+To do so, it first requires to:
+
+- Request a custom permission defined by AdAway named `org.adaway.permission.SEND_COMMAND`
+- Send a broadcast intent to AdAway with the command to apply
+  - The intent action must be `org.adaway.action.SEND_COMMAND`
+  - The intent must have an extra String to specify the command where its key is `COMMAND` and its value the command name (in uppercase).
+  - The intent package must be specified to `org.adaway` on modern Android versions (4.0+) for security reason.
+
+The currently available commands are:
+
+- `START` to enable ad-blocking,
+- `STOP` to disable ad-blocking.
+
+All available commands can be found [here](https://github.com/AdAway/AdAway/blob/master/app/src/main/java/org/adaway/broadcast/Command.java).
+
+_Note:_ In order to request the custom permission, the automation application must declare it in its manifest. This might require an update from its developer. Until it is done, check the compatibility mode below.
+
+## Compatibility mode
