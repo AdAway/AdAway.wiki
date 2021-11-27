@@ -16,6 +16,7 @@ After adding hostnames to your list you need to apply AdAway again!
 ## Amazon App Shop
 
   * ``*amazon-adsystem.com``
+  * ``aan.amazon.com``
 >_Note by calatorius._<br>
 > With amazon app in spain I have to use amazon to work with it. I use only \*amazon-adsystem.com the app doesn't work
 
