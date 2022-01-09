@@ -13,6 +13,14 @@ After adding hostnames to your list you need to apply AdAway again!
 
   * ``*.cloudfront.net``
 
+## [Adult Swim](https://play.google.com/store/apps/details?id=com.adultswim.videoapp.android)
+  * ``ad.auditude.com``
+  * ``bea4.v.fwmrm.net``
+  * ``dpm.demdex.net``
+  * ``geo.ngtv.io``
+  * ``sb.scorecardresearch.com``
+  * ``sstats.adultswim.com``
+
 ## Amazon App Shop
 
   * ``*amazon-adsystem.com``
