@@ -58,6 +58,10 @@ After adding hostnames to your list you need to apply AdAway again!
 ## Fitbit (Clockface and App store)
   * ``www.google-analytics.com``
 
+## [HackerBot](https://cheatware.net/android/hackerbot)
+  * ``*.hackerbot.net``
+  * ``hackerbot.net``
+
 ## Medscape
   * ``bi.medscape.com``
 
