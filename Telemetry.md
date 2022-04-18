@@ -35,7 +35,7 @@ If you want to learn more about Sentry, check [the Mozilla detailed documentatio
 
 ## FAQ
 
-* _Why include telemetry in AdAWay?_
+* _Why include telemetry in AdAway?_
 
 Telemetry should help a lot to improve the application. Only few users report bug and attach logcat on GitHub issues or development forum. It offers a way to anyone to contribute to the application development.
 
