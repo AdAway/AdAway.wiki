@@ -1,1 +1,0 @@
-edge.mqtt.facebook.com
