@@ -100,6 +100,9 @@ After adding hostnames to your list you need to apply AdAway again!
 ## TechCrunch
   * ``o.aolcdn.com``
 
+## [Twitter](https://play.google.com/store/apps/details?id=com.twitter.android)
+  * ``t.co``
+
 ## [Viggle](https://play.google.com/store/apps/details?id=com.functionx.viggle)
   * ``data.flurry.com``
 
