@@ -12,6 +12,9 @@ After adding hostnames to your list you need to apply AdAway again!
 ## 9Gag
 
   * ``*.cloudfront.net``
+## [Adobe Scan](https://play.google.com/store/apps/details?id=com.adobe.scan.android)
+  * ``sstats.adobe.com``
+  * ``dpm.demdex.net``
 
 ## [Adult Swim](https://play.google.com/store/apps/details?id=com.adultswim.videoapp.android)
   * ``ad.auditude.com``
