@@ -4,7 +4,7 @@ The following host sources are default in AdAway and thus supported by the autho
 
 | Website & direct URLs | Description   | License |
 | --------------------- | ------------- | ------- |
-|[adaway.org](https://adaway.org) <br/>`https://adaway.org/hosts.txt` | Special hosts file for AdAway containing mobile ad provider. | CC Attribution 3.0 |
+|[adaway.org](https://adaway.org) <br/>`https://adaway.org/hosts.txt` | دSpecial hosts file for AdAway containing mobile ad provider. | CC Attribution 3.0 |
 |[github.com/StevenBlack/hosts](https://github.com/StevenBlack/hosts)<br/>`https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts`| Default StevenBlack's host file containing adware and malware domains - See [readme.md](https://github.com/StevenBlack/hosts/blob/master/readme.md) for a variety of other blocking categories. | [MIT license](https://github.com/StevenBlack/hosts/blob/master/license.txt) |
 |[pgl.yoyo.org/adservers](https://pgl.yoyo.org/adservers)<br/>`https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimetype=plaintext`| Yoyos Hosts file in several formats. | [MCRAE GENERAL PUBLIC LICENSE (version 4.r53)](https://pgl.yoyo.org/license/) |
 | [winhelp2002.mvps.org](https://winhelp2002.mvps.org)<br/>`https://winhelp2002.mvps.org/hosts.txt` | Hosts file project of a former Microsoft Most Valuable Professional (MVP). | CC Attribution-NonCommercial-ShareAlike 3.0 |
