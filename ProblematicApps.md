@@ -36,6 +36,9 @@ After adding hostnames to your list you need to apply AdAway again!
   * ``aan.amazon.com``
   * ``device-metrics*.amazon.com``
 
+## Amazon Prime Video
+  * ``api.us-east-1.aiv-delivery.net``
+
 ## Asphalt 8
   * ``*gameloft*``
 
