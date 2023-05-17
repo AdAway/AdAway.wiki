@@ -11,7 +11,6 @@ After adding hostnames to your list you need to apply AdAway again!
 
 ---
 ## 9Gag
-
   * ``*.cloudfront.net``
 
 ## [Adobe Acrobat Reader](https://play.google.com/store/apps/details?id=com.adobe.reader)
