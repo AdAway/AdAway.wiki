@@ -1,3 +1,6 @@
+# Problematic Apps
+
+This page lists apps with known issues and the associated URLs to whitelist.
 
 Some applications need to connect to specific hostnames, that normally provide ads. To get these apps working some hostnames need to be allowed.
 
@@ -8,6 +11,10 @@ In AdAway 5.x and above, you need to add them to your _Allowed_ list.<br>
 _Allowed_
 
 After adding hostnames to your list you need to apply AdAway again!
+
+# Contributing
+
+If you'd like to contribute to this page, please follow [the contributing guide](https://github.com/AdAway/AdAway/blob/master/CONTRIBUTING.md).
 
 ---
 ## 9Gag
