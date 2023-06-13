@@ -61,6 +61,9 @@ If you'd like to contribute to this page, please follow [the contributing guide]
   * ``s0.2mdn.net``
   * ``livepassdl.conviva.com``
 
+## ClickUp
+  * ``*.split.io``
+
 ## CNN Breaking US & World News
   * ``geolocation.onetrust.com``
 
