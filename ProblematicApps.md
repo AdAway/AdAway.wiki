@@ -39,8 +39,6 @@ If you'd like to contribute to this page, please follow [the contributing guide]
 ### Amazon App Shop
 
   * ``*amazon-adsystem.com``
->_Note by calatorius._<br>
-> With amazon app in spain I have to use amazon to work with it. I use only \*amazon-adsystem.com the app doesn't work
 
 ### Amazon Shopping
 
