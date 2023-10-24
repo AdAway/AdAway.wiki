@@ -16,9 +16,7 @@ After adding hostnames to your list you need to apply AdAway again!
 
 If you'd like to contribute to this page, please follow [the contributing guide](https://github.com/AdAway/AdAway/blob/master/CONTRIBUTING.md).
 
-## List of Hostnames to Whitelist for Specific Apps
-
-If you're experiencing issues with any of the following apps, add the relevant hostname to the `Allowed` section in AdAway.
+## List of App Hostnames
 
 ### 9Gag
   * ``*.cloudfront.net``
