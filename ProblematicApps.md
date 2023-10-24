@@ -12,22 +12,23 @@ _Allowed_
 
 After adding hostnames to your list you need to apply AdAway again!
 
-# Contributing
+## Contributing
 
 If you'd like to contribute to this page, please follow [the contributing guide](https://github.com/AdAway/AdAway/blob/master/CONTRIBUTING.md).
 
----
-## 9Gag
+## List of Hostnames to Exclude for Apps
+
+### 9Gag
   * ``*.cloudfront.net``
 
-## [Adobe Acrobat Reader](https://play.google.com/store/apps/details?id=com.adobe.reader)
+### [Adobe Acrobat Reader](https://play.google.com/store/apps/details?id=com.adobe.reader)
   * ``sstats.adobe.com``
 
-## [Adobe Scan](https://play.google.com/store/apps/details?id=com.adobe.scan.android)
+### [Adobe Scan](https://play.google.com/store/apps/details?id=com.adobe.scan.android)
   * ``sstats.adobe.com``
   * ``dpm.demdex.net``
 
-## [Adult Swim](https://play.google.com/store/apps/details?id=com.adultswim.videoapp.android)
+### [Adult Swim](https://play.google.com/store/apps/details?id=com.adultswim.videoapp.android)
   * ``ad.auditude.com``
   * ``bea4.v.fwmrm.net``
   * ``dpm.demdex.net``
@@ -35,103 +36,103 @@ If you'd like to contribute to this page, please follow [the contributing guide]
   * ``sb.scorecardresearch.com``
   * ``sstats.adultswim.com``
 
-## Amazon App Shop
+### Amazon App Shop
 
   * ``*amazon-adsystem.com``
 >_Note by calatorius._<br>
 > With amazon app in spain I have to use amazon to work with it. I use only \*amazon-adsystem.com the app doesn't work
 
-## Amazon Shopping
+### Amazon Shopping
 
   * ``*.amazon-adsystem.com``
   * ``aan.amazon.com``
   * ``device-metrics*.amazon.com``
 
-## Amazon Prime Video
+### Amazon Prime Video
   * ``api.us-east-1.aiv-delivery.net``
 
-## Asphalt 8
+### Asphalt 8
   * ``*gameloft*``
 
-## CamScanner
+### CamScanner
   * ``d117.intsig.net``
   * ``*intsig*``
 
-## CBC Sports, Olympics, News, etc. (Also web streaming video)
+### CBC Sports, Olympics, News, etc. (Also web streaming video)
   * ``s0.2mdn.net``
   * ``livepassdl.conviva.com``
 
-## ClickUp
+### ClickUp
   * ``*.split.io``
 
-## CNN Breaking US & World News
+### CNN Breaking US & World News
   * ``geolocation.onetrust.com``
 
-## [DANA - Indonesia's Digital Wallet](https://play.google.com/store/apps/details?id=id.dana&hl=en&gl=US)
+### [DANA - Indonesia's Digital Wallet](https://play.google.com/store/apps/details?id=id.dana&hl=en&gl=US)
   * ``*branch.io*``
   * ``*split.io*``
 
-## Facebook
+### Facebook
   * ``edge.mqtt.facebook.com``
   * ``graph.facebook.com``
 
-## Fitbit (Clockface and App store)
+### Fitbit (Clockface and App store)
   * ``www.google-analytics.com``
 
-## [HackerBot](https://cheatware.net/android/hackerbot)
+### [HackerBot](https://cheatware.net/android/hackerbot)
   * ``*.hackerbot.net``
   * ``hackerbot.net``
 
-## Medscape
+### Medscape
   * ``bi.medscape.com``
 
-## My Verizon / NFL Mobile application
+### My Verizon / NFL Mobile application
   * ``ehg-verizon.hitbox.com``
   * ``oascentral.verizononline.com``
 
-## N24
+### N24
   * ``*s0.2mdn.net*`` (videos?)
 
-## nbcnews.com
+### nbcnews.com
   * ``*msnbc*``
   * ``*nbcnews*``
 
-## NordVPN
+### NordVPN
   * ``launches.appsflyer.com``
 
-## realtor.com
+### realtor.com
   * ``assets.adobedtm.com``
 
-## RTV4D
+### RTV4D
   * ``s0.2mdn.net``
 
-## [Sport1](https://play.google.com/store/apps/details?id=sport1.mobile.android.apps)
+### [Sport1](https://play.google.com/store/apps/details?id=sport1.mobile.android.apps)
   * ``ad.71i.de``
 
-## Star Wars Commander
+### Star Wars Commander
   * ``connect.tapjoy.com``
 
-## Tapatalk
+### Tapatalk
   * ``redirect.viglink.com``
 
-## TD Insurance
+### TD Insurance
   * ``nexus.ensighten.com``
 
-## TechCrunch
+### TechCrunch
   * ``o.aolcdn.com``
 
-## [Twitter](https://play.google.com/store/apps/details?id=com.twitter.android)
+### [Twitter](https://play.google.com/store/apps/details?id=com.twitter.android)
   * ``t.co``
 
-## [Viggle](https://play.google.com/store/apps/details?id=com.functionx.viggle)
+### [Viggle](https://play.google.com/store/apps/details?id=com.functionx.viggle)
   * ``data.flurry.com``
 
-## Wordpress Stats
+### Wordpress Stats
   * ``stats.wordpress.com``
 
-## Words with friends
+### Words with friends
   * ``androidsdk.ads``
   * ``mydas.mobi``
 
-## YouTube Watch History
+### YouTube Watch History
   * ``*s.youtube.com``
