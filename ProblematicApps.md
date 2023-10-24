@@ -4,11 +4,11 @@ This page lists apps with known issues and the associated URLs to whitelist.
 
 Some applications need to connect to specific hostnames, that normally provide ads. To get these apps working some hostnames need to be allowed.
 
-In AdAway 4.x and below, you need to add them to your _Whitelist_.<br>
-_Your Lists -> Whitelist_
-
-In AdAway 5.x and above, you need to add them to your _Allowed_ list.<br>
-_Allowed_
+- For AdAway versions 4.x and below, add the URLs to your _Whitelist_.
+  - Navigate to: _Your Lists -> Whitelist_
+  
+- For AdAway versions 5.x and above, add the URLs to your _Allowed_ list.
+  - Navigate to: _Allowed_
 
 After adding hostnames to your list you need to apply AdAway again!
 
@@ -16,7 +16,9 @@ After adding hostnames to your list you need to apply AdAway again!
 
 If you'd like to contribute to this page, please follow [the contributing guide](https://github.com/AdAway/AdAway/blob/master/CONTRIBUTING.md).
 
-## List of Hostnames to Exclude for Apps
+## List of Hostnames to Whitelist for Specific Apps
+
+If you're experiencing issues with any of the following apps, add the relevant hostname to the `Allowed` section in AdAway.
 
 ### 9Gag
   * ``*.cloudfront.net``
