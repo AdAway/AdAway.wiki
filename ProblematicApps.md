@@ -77,6 +77,18 @@ If you'd like to contribute to this page, please follow [the contributing guide]
 ### Fitbit (Clockface and App store)
   * ``www.google-analytics.com``
 
+### [Geico Mobile](https://play.google.com/store/apps/details?id=com.geico.mobile) (Insurance)
+ * ``api.radar.io``
+ * ``dpm.demdex.net``
+ * ``cm.everesttech.net``
+ * ``*.quantummetric.com``
+ * ``smetrics.carfax.com``
+ * ``cdn.optimizely.com``
+ * ``bam.nr-data.net``
+ * ``*.urbanairship.com``
+
+**Note**: may need to restart entire phone after applying
+
 ### [HackerBot](https://cheatware.net/android/hackerbot)
   * ``*.hackerbot.net``
   * ``hackerbot.net``
