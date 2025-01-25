@@ -131,6 +131,9 @@ If you'd like to contribute to this page, please follow [the contributing guide]
 ### TechCrunch
   * ``o.aolcdn.com``
 
+### [The CW](https://play.google.com/store/apps/details?id=com.cw.fullepisodes.android)
+  * ``pubads.g.doubleclick.net``
+
 ### [Twitter](https://play.google.com/store/apps/details?id=com.twitter.android)
   * ``t.co``
 
