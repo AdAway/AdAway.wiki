@@ -1,2 +1,0 @@
-jdjjddi skksksk
-bsnsjd dmksks
