@@ -1,0 +1,1 @@
+https://warui.intaa.net/adhosts/hosts_lb.txt
