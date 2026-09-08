@@ -1,4 +1,5 @@
-```[text](url)`# example hosts file
+```text`
+# example hosts file
 
 ::1  localhost
 
@@ -17,3 +18,4 @@
 127.0.0.1 008.free-counter.co.uk
 111.222.1.1 localhost
 123.111.1.1 0.r.msn.com
+```
